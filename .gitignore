@@ -1,0 +1,30 @@
+# Fichiers de configuration locaux
+.env
+.env.local
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.swp
+*.bak
+*.cache
+
+# Fichiers de test (à ne pas versionner)
+test_*.php
+generer_*.php
